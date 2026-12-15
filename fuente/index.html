@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nuevo ticket · Soporte GTI</title>
+  <link rel="stylesheet" href="/estilos.css"><script defer src="/app.js"></script>
+</head>
+<body>
+<header><div class="marca"><svg width="34" height="34" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+<rect width="36" height="36" rx="10" fill="#c4f4cc"/><path d="M8 21v-4a10 10 0 0 1 20 0v5q0 6-8 6M8 17h4v7H9a1 1 0 0 1-1-1zm20 0h-4v7h3" stroke="#123c37" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>Soporte GTI</div><span>Mesa de ayuda</span></header>
+<main>
+  <aside><div class="tag">SOPORTE TÉCNICO</div><h1>Reporta un problema</h1>
+    <p>Cuéntanos qué ocurrió. Al enviar tu reporte recibirás un número de ticket para darle seguimiento.</p>
+    <div class="ayuda"><b>Antes de enviar</b><p>Incluye el mensaje de error y los pasos para reproducirlo. Oculta datos personales y contraseñas en la captura.</p></div>
+  </aside>
+  <section>
+    <form id="reporte">
+      <h2>Nuevo ticket</h2>
+      <label for="asunto">Asunto <span aria-hidden="true">*</span></label>
+      <input id="asunto" placeholder="Ej. No puedo acceder al aula virtual" required maxlength="180">
+      <label for="detalle">Descripción <small>Opcional</small></label>
+      <textarea id="detalle" rows="4" maxlength="3000" placeholder="¿Qué estabas haciendo cuando surgió el problema?"></textarea>
+      <label for="archivo">Captura de pantalla <small>Opcional</small></label>
+      <label class="zona" id="zona">
+        <input type="file" id="archivo" accept="image/png,image/jpeg">
+        <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V3m-5 5 5-5 5 5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></svg>
+        <span>Seleccionar imagen<small>PNG o JPG de hasta 5 MB</small></span>
+      </label>
+      <div id="vista" hidden><img alt="Vista previa de la captura"><span></span>
+        <button id="quitar" type="button">Quitar</button></div>
+      <p role="alert" id="error"></p>
+      <button id="enviar">Enviar ticket <span aria-hidden="true">→</span></button>
+    </form>
+    <div id="exito" role="status" hidden>
+      <div class="check">✓</div><h2>Ticket registrado</h2>
+      <p id="numero"></p><p id="resumen"></p><p>Guarda este número para consultar el estado de tu reporte.</p>
+      <button id="otro">Crear otro ticket</button>
+    </div>
+  </section>
+</main>
+<footer>Soporte GTI <span>Gestión de peticiones con Redmine</span></footer>
+</body></html>

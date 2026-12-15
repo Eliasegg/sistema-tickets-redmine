@@ -1,0 +1,12 @@
+POST http://127.0.0.1:3000/issues.json
+Accept: application/json
+Content-Type: application/json
+X-Redmine-API-Key: {{$dotenv API_KEY}}
+
+{
+  "issue": {
+    "project_id": 1,
+    "subject": "La impresora del laboratorio aparece sin conexión",
+    "description": "Prueba de API. El equipo de recepción no detecta la impresora."
+  }
+}

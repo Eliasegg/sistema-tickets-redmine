@@ -1,0 +1,3 @@
+GET http://127.0.0.1:3000/issues.json?project_id=1&status_id=*&sort=id:desc
+Accept: application/json
+X-Redmine-API-Key: {{$dotenv API_KEY}}
